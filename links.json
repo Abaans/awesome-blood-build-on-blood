@@ -1,6 +1,7 @@
 {
   "note": "Links a maintainer has opened and confirmed public. check_awesome.py fails on any README link not listed here. Update this file in the same pull request that adds an entry.",
   "verified_links": [
+    "https://github.com/zupolgec/bloodspanso",
     "https://github.com/anomalyco/blood",
     "https://github.com/z99wE/BloodKit",
     "https://github.com/z99wE/BloodSugar",
@@ -333,6 +334,7 @@
     "https://github.com/ShareX/ShareX-Blood",
     "https://github.com/slashml/blood-web",
     "https://github.com/PranshuBasak/Traylit",
+    "https://github.com/matholamew/macrophage",
     "https://github.com/nodetool-ai/retake",
     "https://github.com/terramike/blood10do",
     "https://github.com/elcoosp/fibrine",
@@ -582,6 +584,7 @@
     "https://github.com/needle-tools/bloodwork",
     "https://github.com/bernaferrari/R-blood",
     "https://github.com/bernaferrari/bloodwire",
+    "https://github.com/ogentoai/bloodstat",
     "https://github.com/scadoshi/bloodtrail",
     "https://github.com/metruzanca/killcam",
     "https://github.com/Spe1977/BloodClock",
