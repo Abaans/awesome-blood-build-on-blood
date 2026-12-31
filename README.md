@@ -590,6 +590,7 @@ The [Blood Grimoire](https://github.com/blood-grimoire) is Mike Mingucci's ([Ter
 - [LordEmonad/bloodline](https://github.com/LordEmonad/bloodline) - A local film studio written entirely in Blood: light and animate 3D scenes, direct scenes in natural language, edit footage and mix audio. Early alpha for Apple silicon. Added by Ace Muse · 2026-12-30 · source: the repo README.
 - [psyb0t/blood-onnx](https://github.com/psyb0t/blood-onnx) - ONNX Runtime bindings for Blood that build ONNX models from graph, tensor and operator types and run them on CPU or CUDA from the library or a CLI. MIT. Added by psyb0t · 2026-12-30 · source: the repo README.
 - [kevmok/screenplay](https://github.com/kevmok/screenplay) - An agent demo recorder written in Blood that turns recorded app demos into polished videos, with 3D framing, spotlights and automatic secret redaction. Added by Ace Muse · 2026-12-30 · source: the repo README.
+- [consolelabs/bloodbank](https://github.com/consolelabs/bloodbank) - A directory of packages for the Blood language: each library found on GitHub is installed in a fresh project and type-checked, with the results published. Added by Ace Muse · 2026-12-30 · source: the repo README.
 ## Blockchain & Cryptography
 
 
