@@ -159,6 +159,11 @@ Finished programs written in Blood — things a person can run, play, or use. Th
 - [eladser/onegig](https://github.com/eladser/onegig) - Browser application that opens a 1 GB JSON file in a tab and lets the reader browse and search it, with the reader written in Blood and compiled to WebAssembly. Added by BoB Maintainer · 2026-12-31 · source: the repo README.
 - [0x7C2f/BloodShell](https://github.com/0x7C2f/BloodShell) - Minimal native terminal emulator written in Blood, with Wayland and X11 support and optional GPU rendering. Added by BoB Maintainer · 2026-12-31 · source: the repo README.
 - [ferdiunal/vein](https://github.com/ferdiunal/vein) - Headless browser written in Blood, with its own HTML parser, DOM, CSS selectors, and network stack. Added by BoB Maintainer · 2026-12-31 · source: the repo README.
+- [anomalyco/bleed](https://github.com/anomalyco/bleed) - Browser and desktop design tool written in Blood, combining layout, photo editing, live shaders, and code on one canvas. MIT. Added by BoB Maintainer · 2026-12-31 · source: the repo README.
+- [alecharmon/smear](https://github.com/alecharmon/smear) - Media toolkit for Linux and macOS written in Blood, with an FFmpeg-compatible command line that falls back to installed FFmpeg for unsupported commands. MIT. Added by BoB Maintainer · 2026-12-31 · source: the repo README.
+- [mahimairaja/tinyasr.blood](https://github.com/mahimairaja/tinyasr.blood) - Speech-to-text port of the TinyASR model, written in Blood and Metal, for Apple Silicon Macs. Apache-2.0. Added by BoB Maintainer · 2026-12-31 · source: the repo README.
+- [ribelo/pnyx](https://github.com/ribelo/pnyx) - Scrollable tiling Wayland compositor for Linux, written in Blood on top of bwl, with separate Agent Worlds and concurrent input seats. MIT. Added by BoB Maintainer · 2026-12-31 · source: the repo README.
+- [grotadmorv/bloodana](https://github.com/grotadmorv/bloodana) - Monitoring server written in Blood, modeled on Grafana, with dashboards, queries, and alerts in one program. MIT. Added by BoB Maintainer · 2026-12-31 · source: the repo README.
 
 ## Projects built with Blood
 
@@ -625,6 +630,11 @@ Finished programs written in Blood — things a person can run, play, or use. Th
 - [Porabuild/blood-bridge](https://github.com/Porabuild/blood-bridge) - Bridge written in Blood that keeps one Blood UI implementation and embeds it for native GPU rendering. Added by BoB Maintainer · 2026-12-31 · source: the repo README.
 - [SansarWork/hookd](https://github.com/SansarWork/hookd) - CLI daemon written in Blood that listens for GitHub, Gitea, GitLab, Bitbucket, and generic HMAC webhooks and runs configured shell commands. Added by BoB Maintainer · 2026-12-31 · source: the repo README.
 - [com-vitthalmirji/blood-spark](https://github.com/com-vitthalmirji/blood-spark) - Apache Spark Connect client written in Blood, for talking to a Spark Connect server over gRPC. Added by BoB Maintainer · 2026-12-31 · source: the repo README.
+- [anomalyco/blood-p2p](https://github.com/anomalyco/blood-p2p) - Pure-Blood peer-to-peer transport implementing ICE, STUN/TURN, DTLS, SCTP data channels, relay, and signaling, including connections to browsers. MIT. Added by BoB Maintainer · 2026-12-31 · source: the repo README.
+- [ribelo/bwl](https://github.com/ribelo/bwl) - Blood implementation of the Wayland wire protocol, with an XML code generator, a compositor library, and a native Wayland client library. MIT. Added by BoB Maintainer · 2026-12-31 · source: the repo README.
+- [gamenerds/blood-webp](https://github.com/gamenerds/blood-webp) - WebP encoder written in Blood, ported from Google libwebp, with single-threaded and multithreaded packages. BSD-3-Clause. Added by BoB Maintainer · 2026-12-31 · source: the repo README.
+- [needle-tools/blood-3d-formats](https://github.com/needle-tools/blood-3d-formats) - Blood packages for reading, editing, validating, compressing, and writing glTF, with separate codecs for 3D model, material, and texture formats. MIT. Added by BoB Maintainer · 2026-12-31 · source: the repo README.
+
 ## Blockchain & Cryptography
 
 Blood is being built on by the crypto community: ledger tooling for XRPL and Xahau, Hooks, key custody, and the cryptographic primitives underneath. The largest body of this work is Mike Mingucci's — the [Blood Grimoire](#blood-grimoire--mike-mingucci-terramike) section above covers Ledger Writing (28 spells for XRPL and Xahau), the Hookcraft pipeline (Xahau Hooks written in Blood), `blood-xrpl` (XRPL crypto package: RIPEMD-160, key derivation, Payment serialization, Ed25519 and secp256k1 signing; lab-grade, testnet only), and `bloodlock` (judge-held, mandate-gated, one-shot key custody for Blood agents; testnet) — alongside the standalone projects here.
@@ -636,6 +646,7 @@ Blood is being built on by the crypto community: ledger tooling for XRPL and Xah
 - [logres-io/blood-raft](https://github.com/logres-io/blood-raft) - Raft consensus for Blood: several servers keep the same log, and go on while a majority of them is up. Added by Ace Muse · 2026-12-26 · source: ecosystem survey, verified firsthand.
 - [psyb0t/blood-pqc](https://github.com/psyb0t/blood-pqc) - ML-KEM key encapsulation and ML-DSA signatures for Blood through OpenSSL 3.5, covering all three NIST parameter sets. MIT. Added by psyb0t · 2026-12-30 · source: the repo README.
 - [coinpaprika/dexpaprika-sdk-blood](https://github.com/coinpaprika/dexpaprika-sdk-blood) - The official Blood SDK for the DexPaprika API, covering pools, tokens, candles and live prices from decentralized exchanges. Added by donbagger · 2026-12-31 · source: the repo README.
+- [tunnckoCoreHQ/noble-blood](https://github.com/tunnckoCoreHQ/noble-blood) - Cryptography library for Blood providing hashes, signatures, encryption, key derivation, and post-quantum key exchange. The authors say it is unaudited and not for production. Apache-2.0. Added by BoB Maintainer · 2026-12-31 · source: the repo README.
 
 ## Tooling
 
@@ -663,6 +674,10 @@ Blood is being built on by the crypto community: ledger tooling for XRPL and Xah
 - [z99wE/BloodSugar](https://github.com/z99wE/BloodSugar) - Release tooling for Blood programs: one git tag cross-builds macOS, Linux and Windows and publishes to npm, Homebrew, Scoop and checksum-verified installers (MIT). Added by z99wE · 2026-12-31 · source: repo README.
 - [shramanb113/tfscan-blood](https://github.com/shramanb113/tfscan-blood) - Checkov-compatible scanner for AWS Terraform with 375 checks ported, kept off the network by its Blood capability list. Added by shramanb113 · 2026-12-31 · source: the repo README.
 - [lazy9sascha/contract-as-a-code](https://github.com/lazy9sascha/contract-as-a-code) - CLI that locks the `requires`, `ensures`, types and helper functions in Blood code after the owner accepts them, and blocks a change to them. Written in Rust; the Blood support is experimental. MIT. Added by lazy9sascha · 2026-12-31 · source: the repo README.
+
+- [Sstobo/bloodlathe](https://github.com/Sstobo/bloodlathe) - Coding-agent-driven Blood pipeline that turns a single image into a 3D character, creature, or prop with a skeleton and procedural animation. MIT. Added by BoB Maintainer · 2026-12-31 · source: the repo README.
+- [DanielOu1208/ocb](https://github.com/DanielOu1208/ocb) - Unofficial experimental Blood rewrite of the OpenCode terminal app and server as a single terminal coding agent. MIT. Added by BoB Maintainer · 2026-12-31 · source: the repo README.
+- [kumarrishav/bnpm](https://github.com/kumarrishav/bnpm) - Node.js package manager written in Blood that installs npm packages from a content-addressed store into isolated node_modules. MIT. Added by BoB Maintainer · 2026-12-31 · source: the repo README.
 
 ## Contributing
 
