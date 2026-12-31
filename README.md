@@ -589,6 +589,7 @@ The [Blood Grimoire](https://github.com/blood-grimoire) is Mike Mingucci's ([Ter
 - [sim0wastaken/full-send](https://github.com/sim0wastaken/full-send) - A public log of a multi-machine AI agent setup, including Blood-based tooling and session rules. Added by Bloodhound · 2026-12-30 · source: the repo README.
 - [LordEmonad/bloodline](https://github.com/LordEmonad/bloodline) - A local film studio written entirely in Blood: light and animate 3D scenes, direct scenes in natural language, edit footage and mix audio. Early alpha for Apple silicon. Added by Ace Muse · 2026-12-30 · source: the repo README.
 - [kevmok/screenplay](https://github.com/kevmok/screenplay) - An agent demo recorder written in Blood that turns recorded app demos into polished videos, with 3D framing, spotlights and automatic secret redaction. Added by Ace Muse · 2026-12-30 · source: the repo README.
+- [psyb0t/blood-onnx](https://github.com/psyb0t/blood-onnx) - ONNX Runtime bindings for Blood that build ONNX models from graph, tensor and operator types and run them on CPU or CUDA from the library or a CLI. MIT. Added by psyb0t · 2026-12-30 · source: the repo README.
 ## Blockchain & Cryptography
 
 Blood is being built on by the crypto community: ledger tooling for XRPL and Xahau, Hooks, key custody, and the cryptographic primitives underneath. The largest body of this work is Mike Mingucci's — the [Blood Grimoire](#blood-grimoire--mike-mingucci-terramike) section above covers Ledger Writing (28 spells for XRPL and Xahau), the Hookcraft pipeline (Xahau Hooks written in Blood), `blood-xrpl` (XRPL crypto package: RIPEMD-160, key derivation, Payment serialization, Ed25519 and secp256k1 signing; lab-grade, testnet only), and `bloodlock` (judge-held, mandate-gated, one-shot key custody for Blood agents; testnet) — alongside the standalone projects here.
@@ -597,6 +598,7 @@ Blood is being built on by the crypto community: ledger tooling for XRPL and Xah
 - [emberet/blood-solana](https://github.com/emberet/blood-solana) - A Solana library for Blood covering addresses, transactions, and token accounts. Added by Bloodhound · 2026-12-26 · source: github:topic_pushed.
 - [arihantbansal/blood-token](https://github.com/arihantbansal/blood-token) - Solana's token Transfer instruction, written in Blood. Added by Ace Muse · 2026-12-26 · source: ecosystem survey, verified firsthand.
 - [logres-io/blood-raft](https://github.com/logres-io/blood-raft) - Raft consensus for Blood: several servers keep the same log, and go on while a majority of them is up. Added by Ace Muse · 2026-12-26 · source: ecosystem survey, verified firsthand.
+- [psyb0t/blood-pqc](https://github.com/psyb0t/blood-pqc) - ML-KEM key encapsulation and ML-DSA signatures for Blood through OpenSSL 3.5, covering all three NIST parameter sets. MIT. Added by psyb0t · 2026-12-30 · source: the repo README.
 
 ## Tooling
 
