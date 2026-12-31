@@ -32,7 +32,7 @@ Only public projects that a maintainer has opened and checked are listed. Descri
 
 - [build-on-blood/blood-factory](https://github.com/build-on-blood/blood-factory) - Spec-to-verified-Blood pipeline with a capability gate, reproducible builds, and starter templates.
 - [build-on-blood/.github](https://github.com/build-on-blood/.github) - Organization profile, contributor and maintainer rules, label taxonomy, and community health files.
-- [build-on-blood/blood-skills](https://github.com/build-on-blood/blood-skills) - Coding-agent skills for writing and verifying Blood 0.0.23 projects.
+- [build-on-blood/blood-skills](https://github.com/build-on-blood/blood-skills) - Coding-agent skills for writing and verifying Blood projects. Blood 0.0.28 is the current release contributors build on (previous pin: 0.0.23).
 - [build-on-blood/blood-cages](https://github.com/build-on-blood/blood-cages) - `caps: []` security cages exported over the C ABI, with manifests and build receipts.
 - [build-on-blood/blood-bench](https://github.com/build-on-blood/blood-bench) - Reproducible, hardware-tagged benchmark harness with cross-language correctness checks.
 - [build-on-blood/blood-wasm](https://github.com/build-on-blood/blood-wasm) - WebAssembly target probes, starter templates, and Node.js runtime checks for Blood.
@@ -612,6 +612,7 @@ Finished programs written in Blood — things a person can run, play, or use. Th
 - [forktheseguys/blood-stt](https://github.com/forktheseguys/blood-stt) - Five speech-to-text engines written in Blood in one small program: TinyASR, Cohere Transcribe, Parakeet, Whisper and Canary, running locally with no Python, no account and no connection. Added by Ace Muse · 2026-12-30 · source: the repo README.
 - [jackrdye/blood-mutants](https://github.com/jackrdye/blood-mutants) - A native parallel mutation testing runner written entirely in Blood. Added by Ace Muse · 2026-12-30 · source: the repo README.
 - [culpritsql/blood-mssql](https://github.com/culpritsql/blood-mssql) - SQL Server driver in pure Blood with a TDS 8.0 codec, streaming queries and bulk copy. Added by cristipufu · 2026-12-31 · source: the repo README.
+- [bernaferrari/R-blood](https://github.com/bernaferrari/R-blood) - Independent R interpreter written in Blood for running R scripts, fitting statistical models, and drawing plots. Added by BoB Maintainer · 2026-12-31 · source: the repo README.
 - [bloodfolio/bloodfolio](https://github.com/bloodfolio/bloodfolio) - Directory of apps, tools, and libraries built with Blood, with recent commits, releases, categories, and favorites. Added by BoB Maintainer · 2026-12-31 · source: the repo README.
 - [tomismeta/bspent-pay](https://github.com/tomismeta/bspent-pay) - At-most-once HTTP 402 payment tool for agents, built in Blood, covering x402 and MPP payments. Added by BoB Maintainer · 2026-12-31 · source: the repo README.
 - [ealdent/blood-eagle](https://github.com/ealdent/blood-eagle) - Web framework written in Blood, inspired by Phoenix, for server-rendered pages, JSON APIs, and real-time updates. Added by BoB Maintainer · 2026-12-31 · source: the repo README.
