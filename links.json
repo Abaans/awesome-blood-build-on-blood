@@ -241,7 +241,6 @@
     "https://github.com/AhmetSIRIM/biopsy",
     "https://github.com/AhmetSIRIM/hematoma",
     "https://github.com/adityuhkapoor/lune-blood",
-    "https://github.com/blustdev/blust",
     "https://github.com/hridaydutta123/bloodgraph",
     "https://github.com/JellyPork/blood-socketio",
     "https://github.com/uhvesta/blood-fmt",
@@ -465,7 +464,6 @@
     "https://github.com/Logan9312/Bloodcord",
     "https://github.com/MiraBuildsAI/capillary",
     "https://github.com/Mvrxel/bloody-mrkdwn",
-    "https://github.com/OxFrancesco/blotion",
     "https://github.com/QAInsights/oximeter",
     "https://github.com/Siemko/uap-blood",
     "https://github.com/SuarezPM/bloodopolis",
@@ -581,6 +579,7 @@
     "https://github.com/kriai/drip",
     "https://github.com/lazy9sascha/contract-as-a-code",
     "https://github.com/forrestsweet/pastewarden",
+    "https://github.com/needle-tools/bloodwork",
     "https://github.com/ogentoai/bloodstat"
   ],
   "staged_not_yet_published": []

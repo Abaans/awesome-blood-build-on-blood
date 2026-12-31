@@ -148,6 +148,7 @@ Finished programs written in Blood — things a person can run, play, or use. Th
 - [rchasman/blood-fall](https://github.com/rchasman/blood-fall) - Voice and text control for macOS: a desktop agent written in pure Blood that pins a window and drives your apps by voice or text while you keep typing. (MIT) Added by Ace Muse · 2026-12-31 · source: the repo README.
 - [kriai/drip](https://github.com/kriai/drip) - Push-to-talk dictation for macOS, written in Blood, that types what you say at the cursor (MIT). Added by kriai · 2026-12-31 · source: the repo README.
 - [forrestsweet/pastewarden](https://github.com/forrestsweet/pastewarden) - An AI-assisted clipboard safety scanner written in Blood that reports credential-shaped tokens, dangerous shell pipelines, oversized input, and address swaps without persisting clipboard contents. MIT. Added by forrestsweet · 2026-12-31 · source: the repo README.
+- [needle-tools/bloodwork](https://github.com/needle-tools/bloodwork) - A native macOS disk utility and computing interface, written in Blood and drawn with WebGPU, that shows Git repositories, dependencies, and coding agent activity as cells. MIT. Added by BoB Maintainer · 2026-12-31 · source: the repo README.
 - [ogentoai/bloodstat](https://github.com/ogentoai/bloodstat) - Self-hosted product analytics application written in Blood, compatible with PostHog SDKs, with event tracking, session replays, and SQL queries. Added by BoB Maintainer · 2026-12-31 · source: the repo README.
 
 ## Projects built with Blood
@@ -298,7 +299,6 @@ Finished programs written in Blood — things a person can run, play, or use. Th
 - [AhmetSIRIM/biopsy](https://github.com/AhmetSIRIM/biopsy) - An APK inspector that reproduces apkanalyzer's commands and output, written in Blood. Added by Bloodhound · 2026-12-27 · source: github:search, x:@Ahmetyeterli.
 - [AhmetSIRIM/hematoma](https://github.com/AhmetSIRIM/hematoma) - A memory-leak finder for Android heap dumps, written in Blood. Added by Bloodhound · 2026-12-27 · source: github:search, x:@Ahmetyeterli.
 - [adityuhkapoor/lune-blood](https://github.com/adityuhkapoor/lune-blood) - A standalone Luau runtime and CLI rebuilt in Blood. Added by Bloodhound · 2026-12-27 · source: github:search.
-- [blustdev/blust](https://github.com/blustdev/blust) - A small web framework for Blood. Added by Bloodhound · 2026-12-27 · source: github:search.
 - [hridaydutta123/bloodgraph](https://github.com/hridaydutta123/bloodgraph) - A command-line network-analysis engine with graph algorithms, written in Blood. Added by Bloodhound · 2026-12-27 · source: github:search.
 - [JellyPork/blood-socketio](https://github.com/JellyPork/blood-socketio) - A Socket.IO server and client for Blood. Experimental. Added by Bloodhound · 2026-12-27 · source: github:search.
 - [uhvesta/blood-fmt](https://github.com/uhvesta/blood-fmt) - A lossless, configurable code formatter for Blood. Added by Bloodhound · 2026-12-27 · source: github:search.
@@ -499,7 +499,6 @@ Finished programs written in Blood — things a person can run, play, or use. Th
 - [Logan9312/Bloodcord](https://github.com/Logan9312/Bloodcord) - A Discord library for the Blood programming language. Added by Bloodhound · 2026-12-30 · source: the repo README.
 - [MiraBuildsAI/capillary](https://github.com/MiraBuildsAI/capillary) - A graph database that lives inside your Blood program. It stores things and the links between them on disk, and answers questions about both. Added by Bloodhound · 2026-12-30 · source: the repo README.
 - [Mvrxel/bloody-mrkdwn](https://github.com/Mvrxel/bloody-mrkdwn) - A CommonMark to HTML renderer written in Blood. Added by Bloodhound · 2026-12-30 · source: the repo README.
-- [OxFrancesco/blotion](https://github.com/OxFrancesco/blotion) - An unofficial, early port of Remotion's core idea: make videos with code, with no browser or GPU. Added by Bloodhound · 2026-12-30 · source: the repo README.
 - [QAInsights/oximeter](https://github.com/QAInsights/oximeter) - A proof-of-concept load-test runner that takes Apache JMeter .jmx plans and writes .jtl results. Added by Bloodhound · 2026-12-30 · source: the repo README.
 - [Siemko/uap-blood](https://github.com/Siemko/uap-blood) - Browser, operating system and device detection from user agent strings, ported from uap-go. Added by Bloodhound · 2026-12-30 · source: the repo README.
 - [SuarezPM/bloodopolis](https://github.com/SuarezPM/bloodopolis) - A port of the Micropolis city simulation that runs 1,000 cities at once in a browser tab, at bloodopolis.vercel.app. Added by Bloodhound · 2026-12-30 · source: the repo README.
