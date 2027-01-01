@@ -159,7 +159,7 @@ Finished programs written in Blood — things a person can run, play, or use. Th
 - [eladser/onegig](https://github.com/eladser/onegig) - Browser application that opens a 1 GB JSON file in a tab and lets the reader browse and search it, with the reader written in Blood and compiled to WebAssembly. Added by BoB Maintainer · 2026-12-31 · source: the repo README.
 - [0x7C2f/BloodShell](https://github.com/0x7C2f/BloodShell) - Minimal native terminal emulator written in Blood, with Wayland and X11 support and optional GPU rendering. Added by BoB Maintainer · 2026-12-31 · source: the repo README.
 - [ferdiunal/vein](https://github.com/ferdiunal/vein) - Headless browser written in Blood, with its own HTML parser, DOM, CSS selectors, and network stack. Added by BoB Maintainer · 2026-12-31 · source: the repo README.
-- [Abaans/hemoglyph](https://github.com/Abaans/hemoglyph) - Icon maker for macOS and the command line, written in Blood, that draws matching, animated icons from short text recipes and exports SVG, PNG and Lottie (MIT). Added by Abaans · 2027-01-01 · source: the repo README.
+- [Abaans/hemoglyph](https://github.com/Abaans/hemoglyph) - Icon maker for macOS and the command line, written in Blood, that draws matching, animated icons from short text recipes and exports SVG, PNG and Lottie (MIT). Added by Abaans · 2026-12-31 · source: the repo README.
 
 ## Projects built with Blood
 
